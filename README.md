@@ -70,6 +70,10 @@ The Shiny application allows users to enter:
 
 It then generates a predicted productivity score.
 
+## Application Preview
+
+![Productivity Predictor](productivity-predictor.png)
+
 ## Project Structure
 
 ```text
